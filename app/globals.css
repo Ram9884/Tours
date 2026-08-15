@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    background-color: #F6F1E7;
+    color: #111315;
+    overflow-x: hidden;
+  }
+  ::-webkit-scrollbar { width: 7px; }
+  ::-webkit-scrollbar-track { background: #10261C; }
+  ::-webkit-scrollbar-thumb { background: #667B6D; border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: #F4C542; }
+}
